@@ -43,7 +43,7 @@ def otp_verification(otp):
 
 otp = otp_generation()
 sender_mail = "mvenkatapraveen8343@gmail.com"
-sender_password = "nvap gqra joea cepa"
+sender_password = "xxxx xxxx xxxx xxxx"
 receiver_mail = input("Enter the Receiver Mail : ")
 
 sending_mail(sender_mail, sender_password, receiver_mail, otp)
